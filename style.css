@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+/* Стили для input додавання (Завдання 1) */
+#new-task-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 1em;
+    border-radius: 4px;
+}
+
+/* Стили для елементів списку */
+#task-list {
+    list-style: none;
+    padding: 0;
+}
+
+#task-list li {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    background-color: #fafafa;
+    transition: background-color 0.3s;
+}
+
+/* Стили для checkbox та тексту завдання (Завдання 3, 4) */
+#task-list li input[type="checkbox"] {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.task-text {
+    flex-grow: 1;
+    cursor: default;
+    padding-right: 10px; /* Відступ від дати/часу */
+}
+
+.task-date {
+    font-size: 0.8em;
+    color: #888;
+    margin-right: 15px;
+}
+
+/* Стили для виконаного завдання (Завдання 4) */
+.completed .task-text {
+    text-decoration: line-through;
+    color: #888; /* Сірий колір */
+}
+
+/* Приховати checkbox для виконаних завдань (Завдання 4) */
+.completed input[type="checkbox"] {
+    display: none;
+}
+
+/* Стили для кнопки видалення (Завдання 5) */
+.delete-btn {
+    background: none;
+    border: none;
+    color: #e74c3c;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.2em;
+    line-height: 1;
+    padding: 0 5px;
+}
+
+.delete-btn:hover {
+    color: #c0392b;
+}
+
+/* Стили для режиму редагування (Завдання 6) */
+.edit-input {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+    border: 1px solid #3498db;
+    font-size: 1em;
+}
+
+/* Стили для елементів керування (Завдання 8) */
+.controls {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 5px 0;
+}
+
+#sort-select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    margin-left: 10px;
+}
